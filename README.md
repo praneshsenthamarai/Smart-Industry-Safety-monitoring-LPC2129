@@ -136,7 +136,7 @@ Future Improvements
 - Add a circuit diagram, photographs, and a demonstration video to the
   repository.
 Author
-Your Name
+Your Name: Pranesh P
 
 Update this section with your name, department, institution, and project
 details if required.
