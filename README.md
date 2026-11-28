@@ -138,5 +138,3 @@ Future Improvements
 Author
 Your Name: Pranesh P
 
-Update this section with your name, department, institution, and project
-details if required.
